@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.9" }
-      - run: unzip catsolver(1).zip
+      - run: unzip catsolver.zip
       - run: gradle -p catsolver assembleDebug
       - uses: actions/upload-artifact@v4
         with:
